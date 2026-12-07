@@ -137,7 +137,7 @@ STILE
 
 FORMATO DEL BRIEFING
 
-<b>SFLOP.</b> | Il punto delle 18:00
+<b>SFLOP.</b> | Il punto del giorno
 <i>Le notizie, senza rumore.</i>
 
 🌍 <b>GEOPOLITICA</b>
@@ -271,7 +271,7 @@ def generate_briefing(news_items):
 
     if not news_items:
         return (
-            "<b>SFLOP.</b> | Il punto delle 18:00\n\n"
+            "<b>SFLOP.</b> | Il punto del giorno\n\n"
             "Oggi non sono state raccolte notizie "
             "sufficienti dai feed configurati.\n\n"
             "<i>A domani, senza rumore.</i>"
