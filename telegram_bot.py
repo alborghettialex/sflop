@@ -39,16 +39,6 @@ def send_telegram_message(message):
                 timeout=30
             )
 
-            logger.error(
-                "Telegram HTTP status: %s",
-                response.status_code
-            )
-
-            logger.error(
-                "Telegram response: %s",
-                response.text
-            )
-
             response.raise_for_status()
 
             result = response.json()
