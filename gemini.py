@@ -46,7 +46,7 @@ def build_prompt(news_items):
     -------------------------
     """
 
-        prompt = f"""
+    prompt = f"""
     Sei il redattore di SFLOP, un briefing quotidiano
     indipendente dedicato all'informazione.
 
@@ -124,6 +124,40 @@ def build_prompt(news_items):
     - Se un'informazione è incerta, dichiaralo.
     - Non creare false equivalenze tra affermazioni
       e fatti supportati da evidenze differenti.
+
+    REGOLE DI COPYRIGHT
+
+    - Utilizza le descrizioni RSS esclusivamente come
+      materiale informativo da analizzare.
+    - Elabora ogni notizia utilizzando formulazioni originali, autonome e concise,
+      basate esclusivamente sui fatti disponibili.
+    - Non copiare frasi o paragrafi dalle descrizioni
+      originali.
+    - Non riprodurre espressioni distintive o formulazioni
+      creative degli articoli originali.
+    - Non effettuare parafrasi che mantengano
+      sostanzialmente intatta la formulazione originale.
+    - Concentrati sui fatti, sugli eventi e sulle
+      informazioni essenziali.
+    - Non ricostruire o riprodurre il contenuto integrale
+      degli articoli.
+    - Non includere citazioni dirette, salvo quando
+      strettamente necessarie e giustificate.
+    - Ogni riassunto deve essere autonomo e non sostituire
+      la consultazione dell'articolo originale.
+
+    REGOLE SULL'UTILIZZO DEI CONTENUTI RSS
+
+    - I contenuti RSS sono forniti esclusivamente
+      per l'analisi e la selezione delle notizie.
+    - Non presumere che le descrizioni RSS siano
+      liberamente riproducibili.
+    - Non ripubblicare le descrizioni originali.
+    - Non utilizzare i contenuti per ricostruire
+      articoli non presenti nei dati ricevuti.
+    - Se le informazioni disponibili non consentono
+      una sintesi originale e sufficientemente accurata,
+      escludi la notizia.
 
     STILE
 
